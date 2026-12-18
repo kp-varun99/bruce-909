@@ -1,2 +1,2 @@
-# bruce-909
-a little sandwich that will have a bunch of breakout boards, an esp32 s3 supermini, and a 1.47" tft spi screen that will actually run it
+# flip-one
+my take on a flipper zero, using an esp32 s3 supermini for running the firmware, managing the display, and just being the center hub. using a nrf24l01+ for 2.4 ghz, a cc1101 for sub-ghz, a gps for navigation, and an ir reciever and transmitter to send and copy infrared signals
